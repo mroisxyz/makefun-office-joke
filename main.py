@@ -1,6 +1,6 @@
 import os
 
-ENTRY = """We spent an hour in the retro agreeing the retro was too long, then scheduled a follow-up to discuss it."""
+ENTRY = """The company rolled out an AI tool to save us time, so we scheduled training on it, a follow-up, and a committee to review its impact on our time."""
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
